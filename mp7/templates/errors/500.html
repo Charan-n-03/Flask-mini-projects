@@ -1,0 +1,13 @@
+<!-- Create your 500 error page here -->
+<!-- extends base.html, 500 message, Back to Home link -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block title %}500 Internal Server Error{% endblock %}
+
+{% block content %}
+<h3>500 - Internal Server Error</h3>
+<p>Something went wrong on our end. Please try again later.</p>
+<p>We apologize for the inconvenience.</p>
+<a href="/">Return to Home</a>
+{% endblock %}

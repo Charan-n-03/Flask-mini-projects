@@ -1,0 +1,21 @@
+<!-- Create your feedback list template here -->
+<!-- Extends base.html, loop over entries from DB -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Feedback List</h2>
+{% if entries %}
+    <ul>
+    {% for entry in entries %}
+        <li>
+            <strong>{{ entry.name }}</strong> ({{ entry.email }})<br>
+            {{ entry.message }}<br>
+            <small>{{ entry.created_at }}</small>
+        </li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>No feedback found.</p>
+{% endif %}
+{% endblock %}

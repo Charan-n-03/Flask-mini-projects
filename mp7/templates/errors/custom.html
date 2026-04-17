@@ -1,0 +1,13 @@
+<!-- Create your custom ValidationError page here -->
+<!-- extends base.html, error.message, Back to Home link -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block title %}Validation Error{% endblock %}
+
+{% block content %}
+<h3>Validation Error</h3>
+<p><strong>Error:</strong> {{ error.message }}</p>
+<p>Invalid input detected. This is a custom exception demonstration.</p>
+<a href="/">Return to Home</a>
+{% endblock %}

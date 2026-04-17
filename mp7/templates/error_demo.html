@@ -1,0 +1,16 @@
+<!-- Create your error demo template here -->
+<!-- Links to trigger 404, 500, custom exception -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block title %}Error Demo{% endblock %}
+
+{% block content %}
+<h3>Error Demo Page</h3>
+<p>Click the links below to trigger different error types:</p>
+<ul>
+    <li><a href="/trigger-404">Trigger 404 - Not Found</a></li>
+    <li><a href="/trigger-500">Trigger 500 - Server Error</a></li>
+    <li><a href="/trigger-custom">Trigger Custom - Validation Error</a></li>
+</ul>
+{% endblock %}

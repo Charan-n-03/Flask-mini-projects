@@ -1,0 +1,17 @@
+<!-- Create your home page template here -->
+<!-- Extends base.html, feedback form (name, email, message) -->
+<!-- Form action=url_for('submit'), method=POST -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Submit Feedback</h2>
+<form action="{{ url_for('submit') }}" method="POST">
+    <label>Name: <input type="text" name="name" required></label><br>
+    <label>Email: <input type="email" name="email" required></label><br>
+    <label>Message:<br>
+        <textarea name="message" rows="4" required></textarea>
+    </label><br>
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}

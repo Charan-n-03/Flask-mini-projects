@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1>Welcome,{{username}}</h1>
+<h3>{{session.get('username')}}'s Dashboard</h3>
+{% endblock %}

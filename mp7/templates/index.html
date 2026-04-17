@@ -1,0 +1,16 @@
+<!-- Create your home template here -->
+<!-- extends base.html, info box, link to error demo -->
+<!-- See README.md for complete code -->
+{% extends "base.html" %}
+
+{% block title %}Home - Error Handling Demo{% endblock %}
+
+{% block content %}
+<h3>Error Handling Demo</h3>
+<p>Welcome to the Flask Error Handling demonstration application.</p>
+<p>This app showcases custom error handling using @app.errorhandler and the Flask lifecycle.</p>
+<div class="links">
+    <a href="/">Home</a>
+    <a href="/error-demo">Error Demo</a>
+</div>
+{% endblock %}
